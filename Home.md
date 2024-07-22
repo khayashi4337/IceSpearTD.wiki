@@ -9,4 +9,4 @@ Welcome to the IceSpearTD wiki!
 
 https://phaser.io/news/category/tutorial
 
-[[GitHub入門ガイド]]
+[[Git・GitHub 初心者ガイド：効率的な開発のために]]
